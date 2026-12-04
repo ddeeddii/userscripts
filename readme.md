@@ -1,6 +1,6 @@
 # Userscripts
 
-A collection of small userscripts (featuring currently none) and userstyles that I've made to enhance my browsing experience (hence they are very opinionated), primarily debloating websites.
+A collection of small userscripts and userstyles that I've made to enhance my browsing experience (hence they are very opinionated), primarily debloating websites.
 
 # Usage
 For userstyles, use an extension like Stylus and download them via userstyles.world or manually by copying the CSS code into a new style.
